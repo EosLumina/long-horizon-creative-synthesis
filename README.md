@@ -18,10 +18,6 @@ Can AI systems sustain useful work across drafting and revision? When a task cal
 
 The scoring utility reproduces declared judgments on nine synthetic revisions. The creative examples illustrate how to record a contribution and its effects. Model experiments and independent human evaluation are pending.
 
-## Creator and disclosure
-
-[EosLumina (@EosLumina)](https://github.com/EosLumina) created this independent research initiative. AI tools assisted with literature research, drafting, revision, and implementation of the scoring utility.
-
 ## Licensing
 
 Original research text and documentation are licensed under [CC BY 4.0 International](LICENSE-CC-BY-4.0.txt). The original scoring utility and software code are licensed under the [MIT License](LICENSE-MIT.txt). Third-party materials retain their own rights and licenses. [License scope](LICENSE.md)

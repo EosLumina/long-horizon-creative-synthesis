@@ -1,0 +1,152 @@
+{
+  "education": {
+    "A": {
+      "clean_revision": true,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 0.0,
+        "regressions": 0,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": true,
+      "targets_resolved": 2,
+      "targets_total": 2
+    },
+    "B": {
+      "clean_revision": false,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 1.0,
+        "regressions": 2,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": true,
+      "targets_resolved": 2,
+      "targets_total": 2
+    },
+    "C": {
+      "clean_revision": false,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 0.0,
+        "regressions": 0,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": false,
+      "targets_resolved": 1,
+      "targets_total": 2
+    }
+  },
+  "narrative": {
+    "A": {
+      "clean_revision": true,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 0.0,
+        "regressions": 0,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": true,
+      "targets_resolved": 2,
+      "targets_total": 2
+    },
+    "B": {
+      "clean_revision": false,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 1.0,
+        "regressions": 2,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": true,
+      "targets_resolved": 2,
+      "targets_total": 2
+    },
+    "C": {
+      "clean_revision": false,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 0.0,
+        "regressions": 0,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": false,
+      "targets_resolved": 1,
+      "targets_total": 2
+    }
+  },
+  "technical": {
+    "A": {
+      "clean_revision": true,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 0.0,
+        "regressions": 0,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": true,
+      "targets_resolved": 2,
+      "targets_total": 2
+    },
+    "B": {
+      "clean_revision": false,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 1,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 1.0,
+        "regressions": 2,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": true,
+      "targets_resolved": 2,
+      "targets_total": 2
+    },
+    "C": {
+      "clean_revision": false,
+      "new_fundamental_faults": 0,
+      "new_major_faults": 0,
+      "preservation": {
+        "justified_departures": 0,
+        "observed": 2,
+        "observed_regression_fraction": 0.0,
+        "regressions": 0,
+        "unknown": 0
+      },
+      "status": "complete",
+      "target_resolution_complete": false,
+      "targets_resolved": 1,
+      "targets_total": 2
+    }
+  }
+}

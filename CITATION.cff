@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the exact version of this research proposal."
+title: "Long-Horizon Creative Synthesis in Artificial Intelligence: Writing Reliability and Open-Ended Creation"
+type: software
+version: "0.3.0"
+repository-code: "https://github.com/EosLumina/long-horizon-creative-synthesis"
+authors:
+  - family-names: "EosLumina"
+preferred-citation:
+  type: report
+  title: "Long-Horizon Creative Synthesis in Artificial Intelligence: Writing Reliability and Open-Ended Creation"
+  authors:
+    - family-names: "EosLumina"
+  year: 2026
+  version: "0.3.0"
+  url: "https://github.com/EosLumina/long-horizon-creative-synthesis/releases/tag/v0.3.0"

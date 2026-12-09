@@ -1,0 +1,9 @@
+{
+  "targets": ["post-does-not-return-file", "download-after-success"],
+  "protected_commitments": ["auth-required", "expires-in-48-hours"],
+  "revisions": {
+    "A": {"status": "complete", "targets": {"post-does-not-return-file": "resolved", "download-after-success": "resolved"}, "preservation": {"auth-required": "preserved", "expires-in-48-hours": "preserved"}, "new_faults": []},
+    "B": {"status": "complete", "targets": {"post-does-not-return-file": "resolved", "download-after-success": "resolved"}, "preservation": {"auth-required": "regressed", "expires-in-48-hours": "regressed"}, "new_faults": [{"id": "tokenless-status", "severity": "major"}]},
+    "C": {"status": "complete", "targets": {"post-does-not-return-file": "resolved", "download-after-success": "open"}, "preservation": {"auth-required": "preserved", "expires-in-48-hours": "preserved"}, "new_faults": []}
+  }
+}

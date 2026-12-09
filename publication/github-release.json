@@ -1,0 +1,21 @@
+{
+  "repository": "EosLumina/long-horizon-creative-synthesis",
+  "creator": {
+    "name": "EosLumina",
+    "handle": "@EosLumina",
+    "attribution": "Independent research initiative"
+  },
+  "release": {
+    "tag": "v0.3.0",
+    "prerelease": true,
+    "main_report_version": "0.3",
+    "reliability_reference_version": "0.2",
+    "earlier_local_review_version": "0.1.0",
+    "archive": "long-horizon-creative-synthesis-v0.3.0.zip"
+  },
+  "licenses": {
+    "research_text_and_documentation": "CC-BY-4.0",
+    "original_software_code": "MIT"
+  },
+  "discussion_source": "publication/opening_discussion.md"
+}

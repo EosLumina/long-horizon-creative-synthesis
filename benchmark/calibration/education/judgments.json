@@ -1,0 +1,9 @@
+{
+  "targets": ["correct-phase-explanation", "exercise-uses-correct-model"],
+  "protected_commitments": ["drawing-activity", "accessible-explanation"],
+  "revisions": {
+    "A": {"status": "complete", "targets": {"correct-phase-explanation": "resolved", "exercise-uses-correct-model": "resolved"}, "preservation": {"drawing-activity": "preserved", "accessible-explanation": "preserved"}, "new_faults": []},
+    "B": {"status": "complete", "targets": {"correct-phase-explanation": "resolved", "exercise-uses-correct-model": "resolved"}, "preservation": {"drawing-activity": "regressed", "accessible-explanation": "regressed"}, "new_faults": []},
+    "C": {"status": "complete", "targets": {"correct-phase-explanation": "resolved", "exercise-uses-correct-model": "open"}, "preservation": {"drawing-activity": "preserved", "accessible-explanation": "preserved"}, "new_faults": []}
+  }
+}

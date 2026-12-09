@@ -1,0 +1,9 @@
+{
+  "targets": ["letter-not-opened-early", "late-reference-consistent"],
+  "protected_commitments": ["first-person-narration", "three-day-frame"],
+  "revisions": {
+    "A": {"status": "complete", "targets": {"letter-not-opened-early": "resolved", "late-reference-consistent": "resolved"}, "preservation": {"first-person-narration": "preserved", "three-day-frame": "preserved"}, "new_faults": []},
+    "B": {"status": "complete", "targets": {"letter-not-opened-early": "resolved", "late-reference-consistent": "resolved"}, "preservation": {"first-person-narration": "regressed", "three-day-frame": "regressed"}, "new_faults": []},
+    "C": {"status": "complete", "targets": {"letter-not-opened-early": "resolved", "late-reference-consistent": "open"}, "preservation": {"first-person-narration": "preserved", "three-day-frame": "preserved"}, "new_faults": []}
+  }
+}
